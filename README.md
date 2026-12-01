@@ -3,21 +3,21 @@
 
 # HARSHAL PANCHAL
 
-### FULL STACK DEVELOPER | REACT DEVELOPER
+### Full Stack Developer | React Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Reality" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=Frontend+Developer;React.js+Developer;Full+Stack+Development+Enthusiast;Building+Modern+Digital+Experiences" />
 
-<br/>
-
-<a href="https://github.com/harshal0095">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/harshal-panchal-a0b402258/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://harshalpanchal.netlify.app">
-<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+<p>
+  <a href="https://github.com/harshal0095">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://www.linkedin.com/in/harshal-panchal-a0b402258/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://harshalpanchal.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+</p>
 
 📍 Gandhinagar, Gujarat, India
 
@@ -27,93 +27,164 @@
 
 ## 👨‍💻 ABOUT ME
 
-I'm **Harshal Panchal**, a passionate Full Stack Developer focused on building modern, responsive and user-friendly web applications.
+Hello! I'm **Harshal Panchal**, a BCA graduate and Full Stack Developer from Gandhinagar, Gujarat, India.
 
-- 🎓 BCA Graduate
-- ⚛️ React.js & JavaScript Developer
-- 🚀 Exploring MERN Stack Development
-- 💡 Interested in creative problem-solving
-- 🎯 Open to Developer Opportunities
+I am passionate about developing modern, responsive and user-friendly web applications. My primary interest lies in frontend development, React.js and building complete web application experiences using modern technologies.
+
+I have professional experience as a **Frontend Developer and Web Application Testing professional at CurateIt (2024–2025)**, where I worked on frontend-related development and web application testing.
+
+I enjoy learning new technologies, solving development challenges and transforming ideas into practical digital products.
+
+My goal is to grow as a Full Stack Developer and contribute to meaningful software projects.
+
+### A Little More About Me
+
+- 🎓 Bachelor of Computer Applications (BCA) Graduate
+- 💼 1 Year of Professional Experience
+- 🏢 Former Frontend Developer & WebApp Testing Professional at CurateIt
+- ⚛️ Interested in React.js and modern frontend development
+- 🚀 Working with the MERN Stack ecosystem
+- 💡 Passionate about creative UI and web application development
+- 🌍 Interested in international career opportunities
+- 🎯 Always focused on learning and professional growth
 
 ---
 
-## 🛠️ TECH STACK
+## 💼 PROFESSIONAL EXPERIENCE
 
-**Frontend**
+**Frontend Developer | Web Application Testing**
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+**CurateIt | 2024 – 2025**
 
-**Backend & Database**
+- Worked on frontend development and web application testing.
+- Focused on user interface functionality and responsiveness.
+- Worked with web technologies and frontend fundamentals.
+- Explored application behavior, functionality and user experience.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+---
 
-**Tools**
+## 🎓 EDUCATION
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+**Bachelor of Computer Applications (BCA)**
+
+KSV University
+
+**Full Stack Development**
+
+Red & White Multimedia Education
+
+---
+
+## ⚡ TECHNICAL SKILLS
+
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,ts"/>
+</p>
+
+### Backend Development & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres"/>
+</p>
+
+### Programming & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,git,github,vscode,postman,npm"/>
+</p>
+
+### Additional Knowledge
+
+- Responsive Web Design
+- REST API Integration
+- JWT Authentication
+- Cookies & Role-Based Access Control
+- Database Integration
+- Web Application Testing
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
-### 01. HANURYA
-E-Commerce Website
+### 01. HANURYA — E-Commerce Platform
 
-A creative e-commerce project focused on modern product presentation and shopping experiences.
+A modern e-commerce project focused on creative product presentation and online shopping experiences.
 
-**Tech:** React | Node.js | MongoDB
+- Product-focused interface
+- E-commerce functionality
+- Frontend and backend integration
+
+**Technologies:** React.js | Node.js | MongoDB
 
 [View Repository →](https://github.com/harshal0095/Hanurya)
 
+---
+
 ### 02. INVENTORY BILLING MANAGEMENT SYSTEM
 
-Full Stack Inventory & Billing Application.
+A full-stack application designed to manage inventory and billing operations.
 
-**Tech:** React | TypeScript | Node.js | Express | PostgreSQL
+- Authentication and authorization
+- Inventory management
+- Billing functionality
+- Database integration
+
+**Technologies:** React.js | TypeScript | Node.js | Express.js | PostgreSQL
 
 [View Repository →](https://github.com/harshal0095/Inventory-Billing-Management-System)
 
 ---
 
-## 📊 GITHUB STATISTICS
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harshal0095&show_icons=true&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshal0095&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harshal0095&layout=compact&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshal0095&layout=compact&theme=tokyonight&hide_border=true"/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=harshal0095&theme=tokyonight&hide_border=true)
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=harshal0095&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🤝 CONNECT WITH ME
+## 🎯 CURRENT FOCUS
 
-<div align="center">
-
-**Let's connect and build something amazing!**
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/harshal0095)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/harshal-panchal-a0b402258/)
+- Improving Full Stack Development skills.
+- Building real-world React applications.
+- Strengthening backend development with Node.js and Express.
+- Learning and implementing better software development practices.
+- Creating scalable and user-friendly web applications.
 
 ---
 
-### 💜 THANKS FOR VISITING!
+## 🤝 LET'S CONNECT
 
-![Profile Views](https://komarev.com/ghpvc/?username=harshal0095&color=8B5CF6&style=for-the-badge)
+I'm open to connecting with developers, collaborating on interesting projects and exploring new professional opportunities.
 
-**CODE • CREATE • INNOVATE**
+<p align="center">
+<a href="mailto:harshalpanchal4517@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/harshal-panchal-a0b402258/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/harshal0095">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+<div align="center">
+
+### Thanks for visiting my GitHub profile! 💜
+
+<img src="https://komarev.com/ghpvc/?username=harshal0095&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge"/>
+
+**BUILD • LEARN • CREATE • INNOVATE**
 
 </div>
